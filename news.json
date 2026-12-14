@@ -1,5 +1,1341 @@
 [
   {
+    "title": "[오늘의 증권가 콜] AI·로봇 확장 기대에 노타, 에스엘 목표주가 날아 - 한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qZl9QRWozdFowSjc4Y1Y1d053YnBhMkZTVHRSTUIwOUFYMF90aFNCUjVuZkNjY3JWaUZLVDdEa1pKU3YtOTB5Z0dXN1RjUk4wNDhsVHU0aGRFdw?oc=5",
+    "published": "2026-12-14T23:13:53+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "한국경제",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "한국AX산업협회, ‘로봇 산업전문인력 AI역량강화’ 지원사업 마무리 - 동아일보",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nR1NWRlZtRHFfNFZuQ0plRmN4V1JyN1lYbVppVW9pd1V1UG5hYk1aZi13RlBuMlBKb0tiWGtHUUUtY0ZScVljMlVsOU03UWZxS0U5NkJVc2Y5SWRLMUQ2UFhZTnA1SnM2Q2JRbVBiaGY3alBScFHSAWZBVV95cUxNTzloWUM0UGhUS285MHh4bVo2YkVOb1BBc01fSUNSZnZiTm5oN3RqY3M4WjVJZGVuY1FkblN0aE9ESXpIWmttU0kwVUxfSVdRTWN4bE5hVDU3SlNsYmRLZEozUDJBNXc?oc=5",
+    "published": "2026-12-14T23:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "동아일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "인천로봇랜드 ‘피지컬AI’ 거점 키운다 - 서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HWHpXeVp3b1dXMFBFcDB1ZndhdXdvYUl5aFBsb2xqYjFCVGRGaE9QY2U5VnhRSFM2R3B3QXBvZVhUYjUxMUJlRjBtbUVyZnRFeGfSAVNBVV95cUxQak5QM1p5aDlpRUNqUlpLQjJiRXhCaXdCUXBPOGlxaDFnOVF1STJuVWlVS0VlbkgxazUzSksyc0stX0lEWFo3MnVkT282bHZOT19Cdw?oc=5",
+    "published": "2026-12-14T22:38:41+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "서울경제",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "패러데이 퓨처, 12년 만에 전기차 제조 철수…피지컬 AI 로봇 기업 전환 - 위런치",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zaUx1M3NoQTJYa1ZVa1dfdEpmVWlXYUFkT3ZHVWZOM0dtSWZQbEpOWmotbm5pZmxucjZTTVp6LXZ1VDFwUW9lZ3ltUDNnREE1N0ZYLW4wT05sdTRvczB2VUNHOGY?oc=5",
+    "published": "2026-12-14T16:56:12+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "위런치",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "인천, 대한민국 피지컬 AI 산업 핵심 거점으로 도약한다 - 로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16dXlrby1vTFJCejdrdkkwUWRjSWRBQlN3bWN3S3RHaGJTZ3BWdXRGRV9fUmw2em9xbUVlQ19mRUNpZ1pYRTloQWo5Q0RGaWVTalRIMFdKbzQ5WkV1NTFqRlRNZkxaemRhd0NOcg?oc=5",
+    "published": "2026-12-14T16:45:14+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "로봇신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "이노비즈협회 충북지회, AI로봇제어 전문가 과정 2기 모집 - 중부매일",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ocUZnNGw5d3JGSkppZnZjclB3ek4yZmhJZkxJaWJXTmxrTGZhZzhwSVNSNXJmOG5lYS0wWGRXelBCTDhQYjZoSTFkb1cwLVNLWkcyQmVva1JTdzlkSlB6TXJDczlWRFJVWFdiYzhB0gFuQVVfeXFMTWhxRmc0bDl3ckZKSmlmdmNyUHd6TjJmaElmTElpYldObGtMZmFnOHBJU1I1cmY4bmVhLTBYZFd6UEJMOFBiNmhJMWRvVzAtU0taRzJCZW9rUlN3OWRKUHpNckNzOVZEUlVYV2JjOEE?oc=5",
+    "published": "2026-12-14T14:19:35+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "중부매일",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "J&J 신장 결석 치료용 ‘모나크’ 로봇 주목 - 로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsdWhpQ3ZjeEMwODQyU25GYWh2TFZlakFUVVZTQjVLWVZORkdYaHhEZWZpT2RHN09aNTEyUWpaX2FvS2NsN1VWZm5Hdi1MNGdqVmZKbDBhcUpfSHJkRC02QjVQaXZBSkkyUm1IRA?oc=5",
+    "published": "2026-12-14T13:49:26+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "로봇신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "서비스로봇"
+    ]
+  },
+  {
+    "title": "中 엔진AI, \"휴머노이드 로봇 원가 1000만원 대...모든 가정에 진입할 것\" - 로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRbHBpMWxBV3pDdVZFdE9HT2dSVVVOMW9pNjN3amVLU0RGNXowS0toS0FmMlNmMUo2aEpCWmFaSGZWYW94QmNwa3lVeHhxazljdXVzMGVXc1hIcUt4V0liSUY2eFYyQV93THFoVQ?oc=5",
+    "published": "2026-12-14T13:26:06+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "로봇신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "김해시 AI·로봇 코딩대회 300여명 참석 - 경남매일",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nM1pOS1NhbnBxWXcwQ3lmTzcyM044VEdsQVUyclZpRWRHR0U1amdGTkNRYTVud1N4Nno4ZnlJSVpFS2E3VzV6Q2hiWEpGcWExLU5JcG5tYXpqc2VvVk1XTU0yQkRtUVFMWVE?oc=5",
+    "published": "2026-12-14T12:43:58+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경남매일",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 로봇 기업 최초 피지컬 AI 안전 인증 획득 - ebiznews",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iV0x2Y2JGQ2xWeW83UFAtM1dyMWplUmVRMTVvREVGdzZjeFBZOGk1Z3Jla2stV3FnRE5WMWxWT2tVdzVaN29tWkp1VmpGLWNPOFNvbG1acG5JYzlLQjN4NWJZRWl2UnR3LXZZ?oc=5",
+    "published": "2026-12-14T11:09:06+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "ebiznews",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "“인천 로봇랜드, 전략산업 특화 로봇 집중해야” - 인천일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSzcyeGJtZ1c2WXMxZkt3YWZLaXgyanR3cjBlcGRzRWMybDU0Vjkwci15QmVRV1dJdXlhVUpzb2dmTDRsX3VjVXhiN1VNd2ZXclVyR1R1dU54cmZNLVA2NnR6RmdUZVdZdHFRZ1Z4Y2s?oc=5",
+    "published": "2026-12-14T10:52:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "인천일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "제2회 2026 김해시 AI·로봇 코딩대회 `미래 인재 육성` - 매일신문",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wRWNSMU5tbi1mcG9tQVB6azVqSDc3Yjdqd2Z0RnBzU2JlZ3FGS0tCUjZEcGNlZ09uZ2xPMlRpc19uNUk3TFdybU5fc0NLRDZHd2pyQVFLaVFaNGRTdmNJQ3hR?oc=5",
+    "published": "2026-12-14T09:49:49+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "화성특례시, ‘경기도 AI 기술 기반 노인돌봄 사업’ 돌봄로봇 SOS로 독거노인 응급 이송 - 뉴스미터",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fOVVOM3lMNWpfQ2JvTGVPVUNRbjNPMXVGQjUzaW15RGN1NW01dExWQ3daZ1ZwTFB1Skh6eEJTZEJxcnM2UnU4YUlJbHFFU043?oc=5",
+    "published": "2026-12-14T09:41:31+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스미터",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "충북 AI로봇 실무인재 육성 - 충청매일",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFdmJjTDVXejk4X2Q1ODdRbXdneWpuOWgzakQyZ0tmVU9jWmpZTS1fMU1UaV80VEFma3hDSGxSUHY5SlE3SUFaMW1sSnZmcndENEVWc3IySVVYV0lESTZIeXdjUTVxUWJOVFE?oc=5",
+    "published": "2026-12-14T09:35:08+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "충청매일",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "돌봄로봇, 보급 넘어 현장 정착으로…초고령사회 돌봄 AX 가속 - 포쓰저널",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3REc0MTBqR1V5LS00bFdXTzJKN093QWVWOHh3VWFTQlpDNGtUeW5ZRHI0YWFPMTRDT3VsOUdGMmw4Q3dfeW1YWlVULTVLdHNrZWJnMFJBbkVxS0hEVUtXRFBHSzI?oc=5",
+    "published": "2026-12-14T09:11:01+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "포쓰저널",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "화성시 AI 돌봄로봇, 홀몸 어르신 응급상황 포착…골든타임 확보 - 더팩트",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUWF4ZU1UT0Y3TXF6TTA0VTZtbHprdDFYdW1XYmlXTnQ1N0hxQXVTbXRlTkMyUWNmdnpGWVg2bzgyRXlESlltNnAtb3p1TW51c1NjejVlUGtYaG_SAVZBVV95cUxQZGR4MGlOTGdMYTJfZ1F0eUlDNElQbDNZcXJZN1RuUkJGc0tKTkZEWEpRY09hencyZlpXVDdaVWh3NTM4QWIxUzdlcEVvMmsxX3lwQXlrUQ?oc=5",
+    "published": "2026-12-14T09:07:17+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "더팩트",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "인천시약, AI·로봇 기술 접목…미래형 약국 모델 모색 - 약사공론",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UC1zbGhnS0YxSUVoOU8xV0JKT3kwRzUxMFlTZTNUVFBmdHA4ZHNWbVRqbElrLUhkMFU4Sm95ZDV3Q0NRa2pFbUhCeU9aLTRCQmJJUXBvT2tXWEJLNEI1WmRuQzZNbWhhUFNTLQ?oc=5",
+    "published": "2026-12-14T08:49:32+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "약사공론",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "인천시, '2026 인천 로봇산업 컨퍼런스' 열어… 피지컬 인공지능(AI) 거점 조성 논의 - 경기매일",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hamxvcUJILW9XSldib1FkbjZkVUxWV0RfMXhQb0ZUbmFxTUxyWnY0SnNUaUFCQ0VIU0tZeTRoa0JmMUNwRGQ0YTRuYXlQQ0pGVXpSN1lFY3ZMVzMxWlJXd0Jyc05qWVU?oc=5",
+    "published": "2026-12-14T08:43:58+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경기매일",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "인천시, 인천로봇랜드 중심 피지컬 AI 산업 경쟁력 강화 나서:경인투데이뉴스 - 경인투데이뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9yRm8tUWlsZWk2V2ZFTEREbHNNd0gyVG0yT0lIZGZ4TXVicW81RTd4bWtKSTQ3bUxWZGNzVC1mTVdRWVXSAV9BVV95cUxNVzdObWh6U1VTa2tRRUhwblFnZG5BcUZCREZzUzU5T3JnYXZkdFBzQzNETkJkVW05VEFwaFIxT0VzZkRBMWZUX1UwWWx2OC1CU2lPM29heHgxY2dwdHpMSQ?oc=5",
+    "published": "2026-12-14T08:43:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경인투데이뉴스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "화성시 AI 돌봄로봇, 독거노인 응급상황서 골든타임 확보 - 뉴데일리 경기",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sZ0tkemVJZnNTcWpQZXkxSDJpUVdfWkpCVGFaYW5sLVV0NlNuUFhPRGl0RlVncUN0WmIxVjhOWG5SZXhVR3Yzd1FoZ3dCVzdmWUFyZzFCVUNBcFRYcTdHMUxveE5kalRKNmUtQjJGYkRZMHRnS1U0bmlB0gF_QVVfeXFMTnJDRnh2UzFWNjcxSG44VGd6aFV0SXJUU1hTOFZwc1hORXgxZ2pBa2twQmNZcDRQd2d6Nm83N3lGVFlzdlB2LUt2cVZwSnJia1RQYXNmOFliXy1TX3ZVS082QlVoanlnQ0tGV1V6TkxONU9TaHFObUxKTEY3M3R4WQ?oc=5",
+    "published": "2026-12-14T08:42:41+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴데일리 경기",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "부산 바다에 AI 입힌다…로봇 실증센터·국제 엑스포 구상 - 뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZmJ5bHE1Z1Viamp4d01ZTDhQRVpTRWpuZ2drdm1EQW9XcG5BY1FvY2JLS0FzUVdMVnljSk8za2dQUUlLV0Y4ZlQtOWlOUVNyTTZ2WmhMT1ZsN0lrelk0?oc=5",
+    "published": "2026-12-14T08:35:18+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스1",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "돌봄로봇 어디까지 왔나-① - 에이블뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6NGlhMGFQQWNCbU0zZ1RoMEg3OXZ6b3ZvVUxraWJ2N040WGJ3T2VwUEM1Vi1WWjBlc0tnWHpzcGQxcHB3Tm5ta3dkTFlCbFZqUzByeGhUQkYzOUdSQ3Vsbng4NTFxeEZoWnNSSVlR0gFyQVVfeXFMTmFtZjhKQmdOdmtmZlBQTF9ZRUJDVXdEeWVFNEZ6SlFxc05aNW9SRXlBemZyTjdGVk5maWNmdEJ0dXVtTHZBczNlREdKZHcwbWRIZlJxWFV4LWpQcEYtYThuUlJNWGxGa2FoRTNBUDNEeHNR?oc=5",
+    "published": "2026-12-14T08:26:38+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "에이블뉴스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "서비스로봇"
+    ]
+  },
+  {
+    "title": "강원도, AI·로봇 기반 의료산업 거점 조성 추진 - 아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56OEkzZHF1RzUwV19zYzlNQXNjcXAza2ZVemFieno2N0NPYmhxQ0c5RnY2N1FyR1A0OFFJWEkxTTl4N0YwR3VLRXFBdElxZkFON2I5SmctdHo1R2l3WGdadHItYTc1Q3FrbV9SMWZ3?oc=5",
+    "published": "2026-12-14T08:14:37+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "아시아투데이",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 로봇 AI 업계 첫 ‘UL 3115’ 인증… 상용화 안전성 검증 - 천지일보",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92RUFWNW1IUmpBdUpMN0V0M2d0czQ0VlJhYVJYVktWY21TeTJfZ3JJbDY1UXdvY1BWa2dDUU1KWDZ0RF8tamI4Nm5XazYzbkNNT2ZwYWczc1UteHVkN1RIeGpuekJxWUQ1bWc?oc=5",
+    "published": "2026-12-14T08:13:46+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "천지일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "현대차·기아, 국내 전기차 생태계 강화…부품업계 로봇·AI 전환 지원 - 파이낸셜신문",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rX3hwVmlzNFd0Yzh0OHNCcVZrR0VmeG1tY1RLdUQ2blpDbjRicWVZUDkwbUFwVnA5SS1BblNweTZGcldWM0VpeUZVZ0RHblY3Z1N5bzJhZjBOQWZNRjZjWXM5R3JQVDlWNVdz?oc=5",
+    "published": "2026-12-14T08:10:31+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "파이낸셜신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "“도와주세요” 긴급 SOS... 화성특례시 AI 돌봄로봇, 독거 어르신 골든타임 사수 - 웹이코노미",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xdEFwZmVDR21lT3VkSzBQTUhUM1Q4U0YyZ2toOFBCRTNJMmtiYnlEbDIxSzFOa2wxOU05UG1nMWZoSld1UUtDOEF5MzcwdTlpa2JDRGgxSFNCQ3hPYXBlMWtLV0hVT0dqclJuc0FNZjlaZw?oc=5",
+    "published": "2026-12-14T08:05:30+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "웹이코노미",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "남양주시장애인복지관, AI·로봇재활서비스 선보여 - 팩트저널",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NbmphQjBmRlBlMHNQQ2dsc3R1UVk4cmJkX3FfTXdIcWI3NzZBR2FJaTBQU01JWXdQcVZJQWppcWZzVUktWjQ1VmhQRUhMb3hJNVc1cktBa3ZZRVhMZXBhUWpR?oc=5",
+    "published": "2026-12-14T08:01:39+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "팩트저널",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "1기 '완판' 충북 AI로봇 과정, 2기 선착순 20명 모집 - 뉴데일리 충청세종",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1renB0a3o2NnRjdUNSS0FLRnpEN1lMLVJRLS1zN2hUM2xHNXdDcjV1V0RFb3JUYllZVl8yYzcwNjg4dHV6Mlc5LWthako4cG5YQ2hfM3RnZmYwQUExYV9UQmNNRlNzVUNXdEdvSE5mUmliVGlKTjdMcy1EVG5DczjSAX9BVV95cUxNa3pwdGt6NjZ0Y3VDUktBS0Z6RDdZTC1SUS0tczdoVDNsRzV3Q3I1dVdERW9yVGJZWVZfMmM3MDY4OHR1ejJXOS1rYWpKOHBuWENoXzN0Z2ZmMEFBMWFfVEJjTUZTc1VDV3RHb0hOZlJpYlRpSk43THMtRFRuQ3M4?oc=5",
+    "published": "2026-12-14T07:51:06+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴데일리 충청세종",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "김해시, ‘AI·로봇 코딩대회’ 개최…미래 디지털 인재 키운다 - 이뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Gd1RLd0N3TDVmTGM3bDloWDRWbmNaUGo2b0dIXzhhWk5wQUltaGcwMDFWai1ua1REV2F3bzNreTlSMUNnbW9SdmZzZWhyckZwNWQwUlBzcTRxYy1KU0dyQnEwTHNSRnpZQTZRay1oNlbSAXRBVV95cUxNSzFtRWIyLTJ2MW0taGhpNzhBUFBfUHRzZ3RDU25WcmJZelZJVFMyMjF0bDlPb3czbVlueERNN3UtWWl2djJOejlCZjVqSF9qNENhQ1hQOFotYnFCSEJtbTk0MUQxT1hHYjM5SWxZZHpxSW9xSA?oc=5",
+    "published": "2026-12-14T07:45:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "이뉴스투데이",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "중랑구, 빈틈없는 어르신 돌봄으로 보건복지부장관상 수상 - 문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yVWNYTkZEX3ZoWXZ0TThfOFh1MkJRazBqRzVBY0lHMkFoWXNEcnNyWkZZN195S29XVFc3aDY1NEV5Rk1uZGNoeFNEZUNXNmR5?oc=5",
+    "published": "2026-12-14T07:43:26+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "문화일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "피지컬AI 시대 대비… 인천 로봇산업 ‘다음 단계’ 모색 - 문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UdlRBZEFHeDh1NnpoZXdHcWJxS3VIOEVaVHlDSUxLYk5BWFpsUDR0WWVqYVNHa09pbkJ1ODJ6elBoQ2dYbXEtdWlYRkxTVVFf?oc=5",
+    "published": "2026-12-14T07:40:13+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "문화일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "中 로봇 핵심기술 수출통제··세계 휴머노이드 97% 점유 - 헬로디디",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zajFOLUVCTzBUZ2NMUkVRbGsxSEZsODBUZUJTWVk3TDhXMHhEY3NLMVUtTUhmZXl2anJJaGsxS3FHN0xSa0JBN19wV09mNHMxanVUWlN6cGVRRWJpc1FkZ3FjMkRxUVZ2eHc?oc=5",
+    "published": "2026-12-14T07:40:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "헬로디디",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "화성시, '경기도 AI 기술 기반 노인돌봄 사업' 로봇 호출로 노인 이송 - 매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nMWlMbnkwWVBpMzB2UHREYnI4Q2hoM0tjelk0Skd3SVJienB0ZGhidU8walN0aE5xR0FpbVpiZjR6QUlnQmdxNXdGSkFaTjlFUkJOUnFhYVBSZzhYUDE1MjlwTmQ?oc=5",
+    "published": "2026-12-14T07:36:06+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일일보",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "화성특례시, AI 돌봄로봇으로 위기에 처한 독거 어르신 응급 이송 지원 - 수도권지역뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBra3JPVHpNSFBxVkFUY0NsaTRuRmRGYU50WV9NUmxGNEh1U1FtZnRRZWlyRGhkMUZvNFlFNGVBcVlOMlpadDQ4cVVXSjJrVFNYSUNhTGZOOW1rV0dDOVdvaGYtaVlHS1JM?oc=5",
+    "published": "2026-12-14T07:36:04+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "수도권지역뉴스",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "LG전자, 로봇 움직임 만드는 AI로 ‘UL 3115’ 안전 인증 - 뉴스인사이드",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ma2NtOXc5TkRQWDFGREFnTmlxcGVYNlRac0pBRi1NQV9EWDF6UkNFdHVOTFRGY2VUQjNuR2ZFN1VoLUtIMk40b1lwMk9hcHJ4TzVoSm5peWpLVVFCOTVpVzZPN0VoSVlYWmE0Wm9R?oc=5",
+    "published": "2026-12-14T07:34:53+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스인사이드",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "가정용 로봇"
+    ]
+  },
+  {
+    "title": "현대·기아·산업통상부·KAMA·한국AI·로봇산업협회 전기차 생태계 경쟁력 강화·車 부품업계 로봇 협력 MOU - 오토투데이",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fMFZtWU9GZTJYZmR6SUs3S29Icm5WQVlwTUlaOWJuTzFVbUFoYl9Cc0VSWmpyOWNIdnA1UXpKWU9FRm9sOV9INFN4R1JfczRkWGFVczBYLXQ1TWlYUjdUUWxIQkNiNVZLY0FlRmltMA?oc=5",
+    "published": "2026-12-14T07:15:08+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "오토투데이",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "이노비즈 기업혁신성장센터, 'AI로봇제어 전문가 과정' 2기 모집 - livesnews.com",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MZkVNb044NUFuMmdrOEZGWlBCb3V4MjFSWVVkQUl2UEJkRWdKcEt1VG5UN1ZiNFJxRmhwUlVVSTIyZ0FMSlJsWks5UnItY1RxNG1QNGYtWkItTm5KSW4wdnd3?oc=5",
+    "published": "2026-12-14T07:10:28+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "livesnews.com",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "릴리커버, AI·로봇 맞춤형 뷰티로 글로벌 사업 확장… 美 메드스파 업계 도입 의사 잇따라 - 피앤피뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWenkwZUxwaW96d19sOW5ob2QxOXh6SGFsRHc2RmJ1YTNJRGZiT0FEQ0ZHTUdkeWFZR1F1NXBrVjBOd29DQmZnOW5uME11U1NOUWNLek9n?oc=5",
+    "published": "2026-12-14T07:07:41+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "피앤피뉴스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "[봇규가 간다] 로봇, 씨앗을 찾아라 ④ | “그래서 넌 뭘 만들 건데?” 코딩 장벽 사라진 로봇 교실...인재 생각 꺼내기 - 헬로티",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UVWxhbUlGRWY1N19qNUFwZHk5b3YyYmV3TG93Vl9zOTJKajJqbU1pOVFPMzUwQm9zMmU2RTVOb0tpeUNLbGZ6NFNVV3RsdHM5XzdaSUVnd2RsWHNob3hn?oc=5",
+    "published": "2026-12-14T07:07:06+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "헬로티",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "인천로봇랜드, 피지컬 AI 산업거점 육성…기업 유치·도심 실증·인재 양성 논의 - 자치의정브리핑",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UcURCd2NETVMyanZNVFZ1U2pIeTNXLXBiNHNFd3lleTNCMHQwb1hWMnpuX3JMNUxELXhsSC1Ea1VWcTlvZy0teG01Sy1qZDM2ZzAxcEhJVEdJUjZOQjZN?oc=5",
+    "published": "2026-12-14T07:04:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "자치의정브리핑",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "\"아가야 119\"…화성시 AI돌봄로봇 SOS로 70대 병원이송 - 뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HU0lJRWR6cmgtX2Q3Ry0zVXo2dmdsUnBVcnVqdWpJRDJwcC1QQXJEaWdMTTdyTGpuaTBIR1hnaUQ4UGZEbWZNWmhSc011OS1RX0hfczNIdllHVHJFTDdMRdIBeEFVX3lxTFBSVTQyRjdKaThVODN0Q2otTXFHS1c5eS00MXlSQk9wS243dVlQMmFjV2ZjRUNMNktEVkYydFpOUE9xaEpFOHNmZ2pvSDI5QjBvdUFtZVdHM0VpRlZGTzBBQnVvVXdEYzFwMnlra21jcUpqaDlxTFVoaQ?oc=5",
+    "published": "2026-12-14T07:03:20+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴시스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "한국AX산업협회, 로봇·AI 실무형 인재 양성 목표 초과 달성 - 중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SVhMVDByN0tCcDVEcW5FNjgzVzBhOE9aZ3RYTHhzUDkxeXI5V0RZamUtWXFOc1BtLXFfT01NZ29zZ3lwYldtdkVEQWQzbEZjNUdIdVh3?oc=5",
+    "published": "2026-12-14T07:03:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "중앙일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "한국AX산업협회, 로봇·AI 실무형 인재 양성 목표 초과 달성 - 미주중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEOXhiTk5VZUlESlJYOTdjdzl2VnBKTzdjMXItY2JNb0VoWmdqRTJvbmtuNk0xTUJmVnFjMmlBTWg3RmRmb2xGZWFyZnI1UUxiUTRyVDQ5QTFKNHRZMkhKWm9n?oc=5",
+    "published": "2026-12-14T07:03:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "미주중앙일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "화성특례시 AI 돌봄로봇, 독거 어르신 골든타임 지켜 - 광역행정신문",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1PakZaOU5PQ0hwdDBweTd0VktrYTljR3RjMGc5bWNQRjgxbHAxMk56ZkhxeWZBdjFPV0h6TElISEZwYVV1?oc=5",
+    "published": "2026-12-14T07:02:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "광역행정신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "로봇 100만대 굴리는 아마존, 왜 배송기사에게 ‘안경’을 씌웠나 - 네이버 프리미엄콘텐츠",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbXlXQnZmODRJZHFfX25FdHNCTm14Z0kwWWtMMmxFUzB4bHVuSC11aGg0MGMxY0JNN2xXb0QxZ2ZUUnRkWUlQejVoMkpGY1lUX0FKcHBJb28tcEZuMlVtbGcyMDNXTDRWTF82NkE2ZlVkcnduV1F6UzFNWlM0SWlvQ1Zabm5NZw?oc=5",
+    "published": "2026-12-14T07:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "네이버 프리미엄콘텐츠",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "가정용 로봇"
+    ]
+  },
+  {
+    "title": "화성특례시 AI 돌봄로봇, 독거노인 응급상황 신속 대응…생명 - 파이낸스투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNYWZDWXJ1aU1ZTVV5bXdPZmhQcWVhMmFNS25seVplcHpPazJ1NWxWTTNSTlJlNV9tR3lrSUNFOXNmNGl0eVpNY3lYSURVR1NxTTBMRUpMUno2eFRUUGRLeVdueFVMcmpMTVpHeA?oc=5",
+    "published": "2026-12-14T06:52:39+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "파이낸스투데이",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "인제대-김해시 'AI/로봇 코딩대회' 개최.. 청소년 디지털 역량 겨루고 '과정평가상'도 시상 - 베리타스알파",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBud0pzWEpLcjhPR1l0VFRydHVxZ2tVVlpGeUIzZDZqVkhoZEhaN09jSl9HQUFzSXpsbTNxZExTTVNIc1o0UDlBOXlmdUFGXzV5SEZwLVR2RldRdHB4THZBUUJjSUFqbHpfUTl1eA?oc=5",
+    "published": "2026-12-14T06:51:40+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "베리타스알파",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "“도와주세요” 긴급 SOS... 화성특례시 AI 돌봄로봇, 독거 어르신 골든타임 사수 - 팝콘뉴스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ab2hjMG56S0Y1OUswcGRkck1XSThhZHBPYmJxTzlOekVhbTd5eWdwSzBFR05GQjE5YXdnR1VCR1AwQndjNlV4c3VZVTdiNHpVaHBNSjR1LUZTQU52M3BuQjFFUWVsVVY2MUw0X05SSGdqQdIBckFVX3lxTE5ab2hjMG56S0Y1OUswcGRkck1XSThhZHBPYmJxTzlOekVhbTd5eWdwSzBFR05GQjE5YXdnR1VCR1AwQndjNlV4c3VZVTdiNHpVaHBNSjR1LUZTQU52M3BuQjFFUWVsVVY2MUw0X05SSGdqQQ?oc=5",
+    "published": "2026-12-14T06:44:05+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "팝콘뉴스",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "천안시, AI로 어르신 고립감 해소 나선다 - ABC뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51d3BqSDFXLTNNYlpKMmlwbTl3NzVQS3RBZGVtcGlrdmFGOWQwX0ZsTTB4a0UwSC1hZ0JEakk5eEpuX0dWRFUtZDI2Nm9Mb1pRWExvbXppTXFSVkZWMk95VHgxWdIBZ0FVX3lxTE9TOHNtOEEzbFA3LVlyVGotbTZHTTNjMjJYVHNQaGg1alJoSXBEbThVR01NZ3VGVWFzXy12Uk1taEZmUlJFblR5SXd4V3gyOG9scnAtRS1zeWpsZmp0ZTdaaTNhS0d4Ylk?oc=5",
+    "published": "2026-12-14T06:42:27+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "ABC뉴스",
+    "categories": [
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "화성특례시 AI 돌봄로봇, 위기 처한 독거노인 생명 지켰다 - 프레시안",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByTDVpc3hWdGZ5MUFXN0RNS1dLcHV6bjZWekVFR284clgyVkxZbWppQmFMUGVYS0h4cFVUalRRRjlNckxHRk9ndmltMEFya1FiU29aT2I4azRGU3g5STlIampZaDB5Zmg2eVhF?oc=5",
+    "published": "2026-12-14T06:40:14+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "프레시안",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "화성시 보급 AI 돌봄로봇 70대 독거노인 응급콜 포착 골든타임 확보 - 뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OaDlFVVdVRFhaZTdYSmx2M1gwNWc2UjdNbGgwOGxGZXI1bm1xbEdSVklFWTNxMy1ZNlJKSmVIM2lOV0lKVzNvVFlzTzRPQzgyNlduTGRaZ1R2NGZG?oc=5",
+    "published": "2026-12-14T06:39:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스핌",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "재난 현장 누빌 AI·로봇 키운다…105억원 국민안전산펀드 결성 - 드론저널",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2R2xzWG5USzduMGZZRTVncmQ3b3JvUzh4UGpfcFhoMjEyN0ljSXM3YV84SnBTNEdiOGZKMEN6cnVJZ1pTUU1sNWx3bF9DallIQWNwRDBuNVdNa2FiLWctcUs1RFF5X2ptdTBFZw?oc=5",
+    "published": "2026-12-14T06:30:47+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "드론저널",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "AI 돌봄 시대, 돌봄 공백은 줄었을까 - 이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aWFuTEFwUFFwNGNaaGZUc1VSSjhqOWRkTTFMejJ5WWFIWFowUG9qMzI1aWhkVnNsbDFMQUZpV243Q1JlNHZwWDNuTExxZjhrRklqY29wNE1aZw?oc=5",
+    "published": "2026-12-14T06:30:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "이투데이",
+    "categories": [
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "화성시 AI 돌봄로봇, 거동 불가 70대 독거노인 구조 - 경기신문",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02UGgtTHV3WmVqUFdIU1lmVFFKbUFoMEpydGgxcTQ3TzRlR3A3Q2I5SXVzVzBuSF9EakJsR0t1Z2tlVHk1aHV0N1BsZy1rbmZzNkI1VkN5Z0EtWVZxOThiODJB?oc=5",
+    "published": "2026-12-14T06:28:54+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경기신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "서정진 셀트리온 회장 “AI·로봇 시대, 충청권이 미래 제조산업의 최적지” - 녹색경제신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BbXVZTW1ieEtLWEVVVW5fMWJ4TDVBYTRXcS1sVzFrT3VXU3RYQ19aZ3ZUTHZVSXdKY2lScTQwWTE4dUphRXVXNy1MTlhkeGcwMTVELWxrV1NnZVVXeHlOck1LWjBYZnZU?oc=5",
+    "published": "2026-12-14T06:22:01+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "녹색경제신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "충남도, 경로당에 ‘AI 안심주치의’·보행 보조 로봇 도입…16억원 지원 > 뉴스 - 천안신문",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1NRk0yWEtyZHdZbXJYR3BQTkpmMUVfZHh6ektxZ3AySHM5d1pRdmdVNkR6WXJlTnU4S0hHeHJnQ056T28?oc=5",
+    "published": "2026-12-14T06:07:53+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "천안신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "\"움직일 수 없다\" 긴급 SOS…화성특례시 AI 돌봄로봇, 독거노인 생사 갈랐다 - 이로운넷",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsNGduWTdfSk4yWnFsMWVrNE1mazMtSDFYRHhtTGVEVVBLbE9TdkFhWnhCd0FsUjRlNU5HMFZqMnpMRjUzVkVLeHpTQWE2UEN5S1dkNEpHNzNsS0VMX1BFRXRxLU1Udw?oc=5",
+    "published": "2026-12-14T06:05:54+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "이로운넷",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
+    "title": "이노비즈협회 기업혁신성장센터, ‘AI로봇제어 전문가 과정’ 2기 교육생 모집 - 동양일보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16bDBZT0pidGNNNGZzVDlPd0NuUFFsa1hDUFpoUTlVVnRuRzVrdEpndjQzT2FTcFdoSWJlS2xMcy0ybnk1Qmo4TkEyOEIyTFJCV1c0T3dRRWR0Yy1NbU90RUJ1OExiX0lQeVkw?oc=5",
+    "published": "2026-12-14T06:05:48+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "동양일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "화성특례시, \"힘이 없어 못 움직여요\"… 홀몸 어르신 살린 AI 돌봄로봇 - 경기타임스 e",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91eXNqUkhhTlRYQWd6cFBBeERwWFdDUFpGTVYzWGZ1MDJ0LW82UmxxY0lIMXNkQ1RRM3M0RGg0NjdXQ3pDYVZZSndvREczUllseWNjOXI0ZnNMSVhBQ0JoUWx6RjEyTEZQS1lscg?oc=5",
+    "published": "2026-12-14T06:01:11+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경기타임스 e",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "“도와주세요” 긴급 SOS... 화성특례시 AI 돌봄로봇, 독거 어르신 골든타임 사수 - 경기평화신문",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5USUNfVUh6VTF4cm1obHVPSXpOa1A2QW9vQWxleVpMczZqRnBORjNhd2dsYW1veS1lUjBjcFNERlM4b3NMZlNiS2F3?oc=5",
+    "published": "2026-12-14T06:01:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경기평화신문",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "[기고] 속도는 로봇에게, 숨 돌릴 틈은 사람에게 - 매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14SDVNc3o4cHVneWliZmNkRWdpX0F0blMzOF9Xemp2RnRwMFJibV85U3JiRDBxVjFwZDVkM1hTSU8zV1RTUUIyS0d0bHRPeHBPY3VHZ3loWTg1cnlsc2UxNkRBUVE?oc=5",
+    "published": "2026-12-14T05:56:20+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "브릴스, 카타르서 ‘제조AI·로봇’ 출사표… 중동 시장 사업 확장 - 경기일보",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1lnUl8tVmlWQ3ZZOEhnYTBORkZ3aEJsUUU2SDN5Qks3RmhfMDRfTGlobEZxbWdQa2IxYlA0SVdVTFUyRW1XQkdmaFJoOUhPRTBtTmY3OVpBVUE?oc=5",
+    "published": "2026-12-14T05:52:39+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경기일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "화성시 AI 돌봄로봇, 독거노인 위기 순간 생명 지켰다 - 경기뉴스광장",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EY1cyc0dlNzYxTV9fQVlqbWV6U2tfZnN0T0lsT0RnZ05VeDZsdGRkc0xyTndocEVRSXJGREFlX2NXQUhGU0xwazJ6NWV5U3ZuUHhaSkw4ZFR4T2tvb3RYNVd3?oc=5",
+    "published": "2026-12-14T05:52:36+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "경기뉴스광장",
+    "categories": [
+      "로봇 산업",
+      "시장·사업 동향"
+    ],
+    "keywords": [
+      "돌봄로봇",
+      "AI 돌봄 서비스"
+    ]
+  },
+  {
+    "title": "하얀뿔미디어, 마카오·주하이 AIE 2026 참가…중국 AI·로봇 전시 살펴 - 헬로티",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80WkoxblI5Ti1aMENkeVM5NTVzWFFqVzZrRTVUaVFDWE5pZjlsS2ZCNS1HNEc5RmxvTndvTHdpZnMtRDNTSzZscWROZEZaak1RMUhBYnk1VHUtNm9qRnZN?oc=5",
+    "published": "2026-12-14T05:47:53+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "헬로티",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "GS건설, 한진과 공동주택 로봇 배송 업무협약 - 뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQjFXSzQ2dmNMeUc3bnBtR0pKeDFKRGFrTmZMdVZoRnAwWDJOdDBLd0J0SnhlOFhVUFlRa3hmSHVFbUFrWGlJNXRRSFVWdzJjUEFNRlNfSGxLTWdJd1E?oc=5",
+    "published": "2026-12-14T05:23:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스투데이",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "서비스로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 세계 로봇 기업 최초 피지컬 AI 기술 안전 인증 획득 - 소비자가 만드는 신문",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yN3B4SGFSeHdKNFdGaFc1bmJjTFZ2TFdiUHBseWpSTndYSDZRSnJzaV9qenhLdlM5YXRJVHladThybXpUOVFLX0dPUDh5T21mRnB1a1ZGeUxjSk9Db2NZSjFOUXVaUTRWd0FCV2RqczhDWEE?oc=5",
+    "published": "2026-12-14T05:05:25+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "소비자가 만드는 신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "가정용 로봇"
+    ]
+  },
+  {
+    "title": "머스크 “AI·로봇, 국가부채 해결...10년 내 보편적 초고소득 시대” - 메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XQ05JMGk2b3pTYktjdkNpd1JEU3RyYTVvWG8waFMyNW5ITlVIbkFDNkRFeWhfM3hvTHp0OFRNR1piMmtUenp0X1RiTklzZ1lYSl9oajBqTzVCSHp4b0tGVw?oc=5",
+    "published": "2026-12-14T04:43:24+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "메트로신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "이노비즈 기업혁신성장센터, ‘AI로봇제어 전문가 과정’ 2기 모집 - 충청타임즈",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wRFZGWlNlemdyclNPOENnNFFfLUY3b2RNUms3cko4bnh6c0ctQzhDRWFfUTBUWWFLcGhCOHRFUjYzYnJxUFBiNXhUQTZiNFJnTmoyZzh1SGFCSUNMMzg4Z3BQT2lkaVBq?oc=5",
+    "published": "2026-12-14T04:39:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "충청타임즈",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "브릴스, 카타르 제조 AI·로봇 시장 진출 추진 - 더스탁(The Stock)",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hUXNEems5YzlKWVhheTdvbzFSdTZCR2FNMHFBcFFlMVo0dHVxZ212NjlUOHdTRkNQUTZXYVM3MEJvTDRFNWxTNlNFNFpGYVE3T2h5TEk1bGFLTVVGUTBLVjNvUEtXTVVQaUE?oc=5",
+    "published": "2026-12-14T04:38:31+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "더스탁(The Stock)",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "GS건설, 한진과 아파트 로봇 배송 추진…세대 현관까지 택배 전달 - 시사포커스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zT3k3cmdKNzNMM2xtWlBSSGs3ejRHaTFZNWlGZ2JFb1drblBqR2xhOGRPLV9PLWNvRzE0SUpndl8xRkJ5WGV5dThGLWJwaGJMbkxwQ1hyS2JfWmxWbmx6bnJLUE1yUTc3d0FoWGVWQQ?oc=5",
+    "published": "2026-12-14T03:21:16+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "시사포커스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "서비스로봇"
+    ]
+  },
+  {
+    "title": "AI·로봇부터 창업까지… 교육기부 진로체험 인증기관 351개 선정 - 한국대학신문",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HeGJydjhDWHdNeWd3VVNSMThHY0g2anMwQ21HVDFFUTVhZklwQk5EejU4TlA4aW52TnZLMTgtZTFCTHVPMFltQnNIdlZCVGg0LUNOdTMtUmtXQ1AyNjhmVU1ab29nZw?oc=5",
+    "published": "2026-12-14T03:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "한국대학신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 로봇용 피지컬 AI 글로벌 안전 인증 획득 - 아이티데일리",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KcndfUGltdW9DRmRMb3R2eldBZ2VQcUtmRUZfTG1WR1FQXzlXYU9zSlZHQUxlcUhQMU1iMjhybEFOSnk2S0pvb0hrTmFzYjRjQ2ZsV1JqMEUyMURHUEJ4S2g3ZWozY3dM?oc=5",
+    "published": "2026-12-14T02:58:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "아이티데일리",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 피지컬 AI 로봇 안전 인증 세계 최초 획득…클로이드 상용화 탄력 - 제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XeDZ5NVNiUTRCU1VlTXBYTzJrSkx4TG9Pa1Rnc2VPNENBazVPR3l2bkRwN1ZOR1F3eWFOcDc5RV9GZm13WWstN1FXMDFkSi1QWXZIbkh3TjdKUEc0U2lLQjYyMkVDVkk?oc=5",
+    "published": "2026-12-14T02:45:05+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "제민일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "열화상카메라 늘리고 AI 로봇 개발…소방관 안전 강화 - 김포오늘뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95ZWNCdlFiR3ZNaExzYVBIbm1DbmZwVmlMYlJpZHdpTEladGhWekJhRkdEYk5QSW9kNW1oTlRCY1luTHVSXzVYVWVxaU9BWGtyM01XdDNQYjQzOHpqY29PQ29WZEotcHB5?oc=5",
+    "published": "2026-12-14T02:44:13+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "김포오늘뉴스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "삼성전자, 16일부터 글로벌 전략회의…AI·로봇 미래 먹거리 집중 점검 - 인포스탁데일리",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ndjdHUVZya3hYNzMxa0RyYmxWSmhhQVBQTWc4M2REWHA4T05yUFRpVHhQWWJOeDJadGxqLVdYcXJoaWptdlIyWnQydFVBRnJrUGlPTVQ5MmtGQXRxRHZRVjRPQmVMdjFGTnBrUkJBMXF4WlZNcEE?oc=5",
+    "published": "2026-12-14T02:32:26+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "인포스탁데일리",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "[뉴스워커_LG전자] 피지컬 AI 로봇 상용화 속도…글로벌 AI 안전 인증 획득 - 뉴스워커",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSThZMmMyRkdXakdvVXU0ZlZmU2RzNW9HdHdoaWc3REZqMWdaRDc5UU9WOFp6ZDlqZGtPV3dUbUMzbUFNX3ZlOEdBazZvWmlfNXJBNU50dEJoazF3MF9FRDZqdnFmN3JyWVJ0OXB2a2FMZFNJ0gF0QVVfeXFMTm9JOFkyYzJGR1dqR29VdTRmVmZTZHM1b0d0d2hpZzdERmoxZ1pENzlRT1Y4WnpkOWpka09Xd1RtQzNtQU1fdmU4R0FrNm9aaV81ckE1TnR0QmhrMXcwX0VENmp2cWY3cnJZUnQ5cHZrYUxkU0k?oc=5",
+    "published": "2026-12-14T02:28:13+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스워커",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자 산업용 AI 로봇 상용화 가까이, '피지컬 AI 기술' UL 솔루션즈의 안전 인증 획득 - 허프포스트코리아",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqeFpyR05DdUlZendBYmVqWllWQTV6UEVSWkpQY1k0WF9ZTGlQeTVnazRIZ0xGUlNjOWlrbDdEX2EyOTlJTVVUSi1ZVmVoTlRNeVVISEM5SQ?oc=5",
+    "published": "2026-12-14T02:10:57+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "허프포스트코리아",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "\"AI·로봇 결합한 자동화 솔루션 주력\"…우진플라임, 오스트리아 R&D 센터서 차세대 사출기 설계 - 한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MQ2lCaG9hYVdCeFRPd1BTTzlFalBSVmk4RlA4SmZtZlQzNVJYSGE5enUxdlJPcUZlclV6OEQ3UFBsNE5Yel9FRW1lekZWUDhGMjhLMkFJT0hZdw?oc=5",
+    "published": "2026-12-14T02:01:40+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "한국경제",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "단국G-앵커사업단 지원 재학생팀, ‘부천AI로봇경진대회’ 대상 등 주요 상 석권 - 단국대학교",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtcnFNaFYzeXQta08yUEJHQWlSUnhHMVlsR1R0UGFlV24tRGNGRWFWN21pc3UxdGVYazZPNlpZOXFJSUtiZlV0VXJBMktaZ3V0YnZodVhqR1VxYl91WERQOW44U3QyVkpVRFN4SW92MA?oc=5",
+    "published": "2026-12-14T02:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "단국대학교",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 피지컬 AI 로봇 '안전 인증' 세계 최초 획득 - 넷제로뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BT2UtcVFFbmJ4MjhFVk12SkxyZTJGNnJtZWR2emdrcms5T3RwMVFHLTRiTU43Nzk1UEl6aEpxaEtZV3ljLU00WXp3a2pxdm1LdThqQVQwNkNOSGJCNlZGSUpSVDFUNFRVSmfSAW5BVV95cUxOcFFYX0xVN1B2ZW5GVks4UEVUMXNCR1ZjYmVOLUtXSFg0ckhic0JBajhtLS02cFZFa1lBbjdyZTc1R0l2czRqdm9EWlQ3dzY1RTJOOG1KRVVIdzdWdHlzRFphX0VHSUxZSDB1ZWF1Zw?oc=5",
+    "published": "2026-12-14T01:43:46+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "넷제로뉴스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "[인터뷰] 김현우 서울시 경제실장 “AI·로봇 등 미래산업 육성…야간경제 활성화로 골목상권에 활력\" - Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMmhFYzc0UllJcHVfTHRpQWkwZVduVDdzNVNYT00xXzl0eWI0cHVfYXZhZy1RZjhGNGdmb2p3RF8xRHdCaXY5MktKS2FGbE1STGFaNENFcjVFbjhueFU2Rlc4NjQ0Rml0TkZ1b0xQQU1RWWtJcG91OGk1NEJfdWdoWkFVc2ZVVWljTGpCbllOYznSAaQBQVVfeXFMT25RWnhqVVVKbk9IOXB1R01ldndYZGNnaVhCbEJ6UGtMT2ljaW9kX3JVNGVHakNZMlUzdWpoT28yYkx5Vms5QXc2VlVkRjhjdVhlM1gtUlpLeWd5c19JaVVvNU9wTHpBTG1hUnBuWDN0N3JGb1dteHlybU9UTm80dmRNS0hSOXZxUjhiUXpYdGNxeDd6Wmdvd1JzUkk1Zms5bUl5Mlo?oc=5",
+    "published": "2026-12-14T01:41:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "Chosunbiz",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "브릴스, 카타르 제조 AI 전환 시장 공략… 현지 제조업체와 자동화 협력 통해 중동 로봇 사업 확대 - 로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00cVktSF8yMmpJZE5wWUNuZnZyRDJWNGNyWFRsV3ZnZWhaZEN5TUNsdUt4emtNblYyazNnNGc2SE5tLVdHVTlUdVlhUGFlSVg1b3U4dlNSdjVkbllqVWdBdHN6SDU5RExKeHJHag?oc=5",
+    "published": "2026-12-14T01:40:55+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "로봇신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "브릴스, 카타르 제조 AI·로봇 시장 공략… 중동 사업 확대 - 한스경제",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVnBvVlhyanBjLVVnd25ZR09UdFFrOVo4ZVVHbmZRQ3dYVGFSWGp5M3ZOVExtVGloZlRxelJTMU1VNU1UWEVSUlFTeUd1NnpXaDFDQl9LdU1tT19XazNnVldYQTliTUxZcEQwTtIBb0FVX3lxTE1hQVRBYU51OWY2Ti1jYXlqNWd4T1dQenlFTlR2OGZ0Q2J3LWlkNy1zN0RhZ2E2WUY1ZmV0NFlFV1paVi0zSDJxWlhLb2loLVAwYVlURlFHYUFFWm9oWTJQWXpEcE56TzN6TlBiSWNqbw?oc=5",
+    "published": "2026-12-14T01:40:18+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "한스경제",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "휴머노이드 로봇 50년 기술 진화…보행에서 피지컬 AI 시대로 - 로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpTlNnMk02akhaS0o1V0ctd3VvVW1CWEdTb2VVdHFuQUFvSF9EZERWc0VzSnk0TDBnYW1wZnNYTWwxMnpCYjQtX3ZiUGlzaTF4dzl6VHExeXhrVzYweERlN3RrLU5vU1ZHRlRHeA?oc=5",
+    "published": "2026-12-14T01:25:32+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "로봇신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "김해시, AI·로봇 코딩대회로 미래인재 문제해결력 키워 - 중도일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rcDdXZTdWMzRUR2lsYVlUQ0gwbEx6N3Q2X3BuZW8wVnlraXFMYW5GQS1tTDhXOENvMzJXWlljbEozUW55Vmh3bkVnRzBEVFljd2dqRFF5MGJiLU9HeExrak9nWHk?oc=5",
+    "published": "2026-12-14T01:22:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "중도일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 피지컬 AI 안전성 검증…로봇 상용화 기반 넓힌다 - 빅데이터뉴스",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iblo5anJxMFBwMU1Db0V6aDlxYk05b01NckFaVy00WDlTcU9tVWFFblRoS2lIM0xwX1hPbzFRLXhhdXpydmpuTjVGdGlzZHBxdGxMdjFfd1pFa2Nfc0RBdV9yUTZ6b3A3U0R3aDJaODFGbEhCdExTVExRZVM?oc=5",
+    "published": "2026-12-14T01:16:32+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "빅데이터뉴스",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "가정용 로봇"
+    ]
+  },
+  {
+    "title": "아마존이 품은 휴머노이드 로봇 '파우나'…가정용 보급까지는 아직 먼 길 - 디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRm1fY1pzQjJiX2dOM093Qm9Kak1xVk1rOEQ4eUVJNVFjT2twcXhmQTBaRjRxM2VnODY2dnNDbmpZR1NVNXctRy02cUtTNmZNaW5FdzhOMGdrQ184NTVGam1tSzFpSGU1N2ZLZmc4ZkM4SWc?oc=5",
+    "published": "2026-12-14T01:15:02+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "디지털투데이",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "가정용 로봇"
+    ]
+  },
+  {
+    "title": "[데스크칼럼] 정부가 로봇의 첫 손님이 됐다…두 번째 손님은 누가 될 것인가 - 산업종합저널",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iakU3WEpEWVVmQ3NmQ1VZZ3RRT2RES1VCRXkzUml3RUR3X2VmRDJITG9LRVV0b3VmNWNjUGwtM0dybndSMmZjYVE1N3RBSnpvU01Z?oc=5",
+    "published": "2026-12-14T01:09:32+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "산업종합저널",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "[심층분석] LG전자, 피지컬 AI 로봇 안전성 국제 인증…로봇 산업 경쟁력, 'AI 성능'에서 '현장 신뢰성'으로 이동 - 뉴스밸류",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vcGRFdkMzc0YtcUxQVUNudFpUejFweUJZUU5fT2xackY4ZXpmY1NiM2FqWl92RjhqSmFPVjVFMW1LTnd3WXUtVEsxSHpiV0ppSUNOWmJOUkJMbm5CVEJpNXRKbjNoa1NQbFE?oc=5",
+    "published": "2026-12-14T01:05:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스밸류",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 피지컬 AI 안전 인증 획득…로봇 상용화 속도 - 비즈워치",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRmZaSVF3RFNxakJLdEc2ZFRURjZNbE56eE9tTHEtVHQ1Z2hudFlTSFYwWi1leVdMNnFablVYdmVELUVndnNTTnpHcHY5b1Z3WnVVcVctUnNxa29veVd1MjFraHQwUU9TY2UtYQ?oc=5",
+    "published": "2026-12-14T01:00:02+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "비즈워치",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 로봇용 피지컬 AI 안전성 공인…'UL 3115' 획득 - www.ebn.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iWTFCeldzRkNwUGFGenFweUNYMEV6QjQtZmF4bG5uUmUxWjZzNUlyV2M4RUE0LXNnaThjN2ZfcmxHVDdnVWw2TGJ4Uk9xY1c3WnNRazNGOXJHU19tZnd4R3dTOURTR1Mt?oc=5",
+    "published": "2026-12-14T01:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "www.ebn.co.kr",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "브릴스, 카타르 제조 AI 시장 공략…중동 로봇 사업 확대 - 헬로티",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CTWYtSHZBYVZjSy1ZRkdHcFJkZERfREJmdWpWNndhUTZTUkFFZFpfaklVVkVoZjI3R19VOUloUms3OTlYMkx1VnhaMjM0SXVlbElxV2x2c3duSVhiUUc0?oc=5",
+    "published": "2026-12-14T00:31:59+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "헬로티",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "강원 의료 AI·로봇, 개발부터 인허가까지 잇는다…15일 국회서 7곳 협약 - 서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFRE4tS1cwZ2tpQlh6LWJKTXFCbklRLUVyaEs3LWhUckJZQlZzRWpBakRkOUZZRWtnYzU4OGdTRW5sNUVVTjNIZmxpTnQ1Mko0YU4yZzFNRXJMY1RSVEtMVUQtTjE?oc=5",
+    "published": "2026-12-14T00:28:48+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "서울경제TV",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑ - 매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
+    "published": "2026-12-14T00:16:56+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일경제 마켓",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "특징주, 인텔리빅스-지능형로봇/인공지능(AI) 테마 상승세에 7.39% ↑ - 매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wQ21Pa0s2ejFtem1SdnplT3BPdXZzRzhQbG11T3FjUHFjc3JlaG9WUll3MTBnWTF4TDhmY29pcnVYdTRKdVVEaXhZMkVGUHhJdGc?oc=5",
+    "published": "2026-12-14T00:16:53+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일경제 마켓",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "특징주, 유디엠텍-지능형로봇/인공지능(AI) 테마 상승세에 0.83% ↑ - 매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fS0ZzV1ItYzhvU210Z254NzF1SHBGZ2I1SVJUbV9DS0M0dlFWODZTTjcxS1oyblB2OS10SjNzajVaV2xyTzExYXJIYUZGTjJsOWc?oc=5",
+    "published": "2026-12-14T00:16:50+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일경제 마켓",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "특징주, 다이나믹솔루션-지능형로봇/인공지능(AI) 테마 상승세에 4.0% ↑ - 매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoUzFmbzdMZG1XM3lTODkyMnpXUmdvUndzaVh0b250NTNweTlPLTdVRkptTUZxNndvOE1xNkh4b2JfUFNqaUtrLXZ2WVExRmNZUEE?oc=5",
+    "published": "2026-12-14T00:16:34+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일경제 마켓",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "특징주, 이스트에이드-지능형로봇/인공지능(AI) 테마 상승세에 15.47% ↑ - 매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45Y3J6Rk9YamV4NWI2QklEU1lrbFRCWkMwX1A2ZnRUMzJzM2RUU1FsWkotd2E4aWprUGpWV05iUFVIS3htZFhVQXZYU2NJYTEteVE?oc=5",
+    "published": "2026-12-14T00:16:22+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "매일경제 마켓",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "日 후지쯔, 다중 로봇 통합 운영하는 '피지컬 AI 플랫폼' 개발 - 로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHeHVQYm9lai0xdGo0YkN4MmI5MDZid1Q3Y0hRQ0N2YlM0Z04tMzZxTGluNkxPZ3NTUE9VS0VyZmh0Q1VoWFdzSk9pcm10bGhvN2ExckIxLUpkNU56ZC1lemZWSlZLeG0tWWdYQg?oc=5",
+    "published": "2026-12-13T23:58:25+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "로봇신문",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "[전문가에 듣는다②-피지컬 AI 패권 경쟁] 로봇만으론 못 이긴다…승부는 제조현장 데이터에 - 뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhM2RkRHNzekc3LVlHZnBySjJKWXotSmxhVVVEOWtDRmF1ZzhCSmw1SUUtR19hV3VDUVRSMXBoS3V4YlZFdGJkZ1ZYaVJkelA2MjRhenFJczFMQ21WazNHZmduWm91R2o1Wmhrcw?oc=5",
+    "published": "2026-12-13T23:57:56+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴시안",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "브릴스, 카타르 제조 AI 전환 시장 공략…중동 로봇 사업 확대 - 뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55UzBsdThOeEpUM1FUNy1MWG41bVJqdDFxS0c1bGZPdHU4a1o3VDN1VHlMdHlqXy1ldWI1d0x1TVhEaE5iSUtoMzA0UHdzTG1ZN2N0YXMwRHRZQTdP?oc=5",
+    "published": "2026-12-13T23:49:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스핌",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
     "title": "브릴스, 카타르 제조 AI·로봇 시장 공략...중동으로 사업 확대 - 미디어인천신문",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nc05IVXE2Wl9oYnRybjdUQmd0OFZEYloxMFhreFlRZzQ5SGd1Y2NDdEtqQ1U4Uk1yazVZd19zQmYxbl9JTnllV0FkYlhoU0NIM25qbEJSdWU1YnFMVjBsN3FHSEVCSk14cFE?oc=5",
     "published": "2026-12-13T23:24:51+00:00",
@@ -104,6 +1440,19 @@
     ]
   },
   {
+    "title": "AI 로봇 시대 성큼…日 보험사, 전용보험·기술투자 나서 - 보험매일",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iaUd0YnhSLUNCZ19rTXdiTmZjYmVnY3BVSHJydFB4N214Zk1DaFV2UzN5cUszWnM5U0dsTThJaE5SSmwtTkp4MnJPT01PajNieVp5YzNBU1BqVzlDb2dnTUwxNDVRNHM?oc=5",
+    "published": "2026-12-13T11:39:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "보험매일",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
     "title": "로봇 100만대 굴리는 아마존, 왜 배송기사에게 ‘안경’을 씌웠나 - TheMiilk",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLd0pBZDZ3cVh2aHVRbDlfNGh4bVg3RVQySVFOTjVpOEp4cm4wbzM0RUhacmlpbzZZd05FWXRHM2tiYUNITEd6NldqeThlaV9O?oc=5",
     "published": "2026-12-13T11:38:45+00:00",
@@ -114,6 +1463,19 @@
     ],
     "keywords": [
       "가정용 로봇"
+    ]
+  },
+  {
+    "title": "AI 돌봄로봇이 복약 알려주고…용인시, 어르신 안전망에 경영대상 3년 연속 - 뉴스N연합",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE45bDhyanVMWlZ6bXBwbWN5VXozNnNvQVVZWGVhTnRYb1B3Rkt3QWhKaFhLdlVKVW45d2dUWGdaSnFhZFRnYm1BbFdn?oc=5",
+    "published": "2026-12-13T11:26:36+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스N연합",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
     ]
   },
   {
@@ -134,6 +1496,19 @@
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zamdydEFGdTctX1dVOGVyRWZySjNKQWZaUmtwakJ1dmlpaHc5WWZpMUhRSVR3aXhBWFdzY25nS1ZoRDEyMFdPN1V0VWg5b0dSdXY0?oc=5",
     "published": "2026-12-13T10:17:00+00:00",
     "first_seen": "2026-12-13T23:27:37.271076+00:00",
+    "source": "OSEN",
+    "categories": [
+      "경쟁사·유사업체"
+    ],
+    "keywords": [
+      "초롱이"
+    ]
+  },
+  {
+    "title": "[사진]고규필, 초롱이도 왔어요 - OSEN",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xQlRUNjlZOEc2VlBuQ3d4S3l6VU51V3htTklIM212RHFlcS12QUFITVpuWl9UallRaG1PN3JsZElPUTB0NHl1MThLTmFLWERTMWsxdw?oc=5",
+    "published": "2026-12-13T10:17:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
     "source": "OSEN",
     "categories": [
       "경쟁사·유사업체"
@@ -192,6 +1567,32 @@
     ],
     "keywords": [
       "AI 로봇"
+    ]
+  },
+  {
+    "title": "로봇이 내년 3월부터 을숙도 생태 해설 - 부산일보",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iZzNZeld2T1BpSDdydGtsNG84U0tGYU8tSjNNMy04aHpJZkRPUFNQa3dEdEdRVXR1V2lJbVJDdE5JT0RxOWptSm4yaVFoVHpYeUN0cXk5cldZeC1MOTl3LTBUNTJhTkZ3Ni14M2ozUV9LWTlVODVYOA?oc=5",
+    "published": "2026-12-13T09:13:13+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "부산일보",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "LG전자, 로봇 업계 최초 피지컬 AI 글로벌 안전인증 획득 - Dosya Haber",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41LTlEU3VLdExWWXN5R2Z0bi14STE5S3dXdExTMWpNdWRZV0w3MVZDWHQxNTFNak13bEVUd1Vibk9zcTVGcjhjQVpiVzljWS1ueW9LWkVKSmtFSkJrZTFhVnNTcDN4a2Jm?oc=5",
+    "published": "2026-12-13T08:54:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "Dosya Haber",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "가정용 로봇"
     ]
   },
   {
@@ -1229,6 +2630,19 @@
     ]
   },
   {
+    "title": "AI 시대, 인간은 무엇으로 살아남는가 - 24. 외로운 노인에게 로봇은 해답인가 - 유스연합",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xbHhaWUliNXloWWlKd1pYYmJhdmNLT201bW1ZcDN2YmdES2U4aWVuaHNwRkVRblBkNnN4Q01reTdjcEs3MGRKbGY1MlNpeVJYb1k0?oc=5",
+    "published": "2026-12-10T23:44:42+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "유스연합",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
+    ]
+  },
+  {
     "title": "​“철강·이차전지 넘어 AI·로봇 도시로”… 포항시, 융합기술 포럼 개최 - 퍼블릭뉴스통신",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mVlphWWU0RVdORmFiajhQQkl1N2p5REJINXY5X2ZLOUYtaVlGTkx6bzhLM05WNHU5N05za3UxOEREemdCMmxZOG9JMG1HMnFhdnRCaGJMV1g5Qzg3U043bkhmUzVQcVpyNGc?oc=5",
     "published": "2026-12-10T23:40:00+00:00",
@@ -2256,6 +3670,19 @@
     ]
   },
   {
+    "title": "[최신 예측] 중고 로봇 시장 규모, 2026년 49억 5,600만 달러 전망｜연평균 성장률 8.1%로 추이 예측｜QYResearch - note",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOTDh4VVk5VGRvZVpHWlA3R3BjQzFkWmxKYlplVldHbXUzcWVBTVpmVzVGNFNPamdQMHU4MDduY1gzV2UyU2xrcUtqcXI5RXJYTFkxTmdma2lwZllTVV9v?oc=5",
+    "published": "2026-12-10T02:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "note",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "서비스로봇"
+    ]
+  },
+  {
     "title": "국민성장펀드, 내년 40조원 지원···AI·로봇 등 6개 분야 투자 - 더리포트",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UMDNpOWZTUjlDYXUyNVpUVjJKb3lUNDdSeVpjQUFZaXZ4NXJtOEFVY0IyY0NueEJZRlp3QkZ0SDZ2YXE4ZzZBaUIxcXE1MUExZHp0QkJSQ1M4VW5INFg4OG9yLU9vZnI0ZzlRN3Fn?oc=5",
     "published": "2026-12-10T01:55:00+00:00",
@@ -2823,6 +4250,19 @@
     "published": "2026-12-09T08:09:00+00:00",
     "first_seen": "2026-12-09T23:34:09.871590+00:00",
     "source": "한스경제",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "로봇이 일하고 AI가 사고 잡는다...10대 건설사, 현장에 '피지컬 AI' 들인다 - 뉴스웨이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zRmpnVjhpR3p5YW5tMFFxM0lnRVBNdG95MGZ5RFJMMWdvc3F3dV8wUkQ0WmVIVU52OF9NbHgzUkhlb2dMcHMtYVFGamlxVDBDT3NqRDNpV1E4ZExzOUxuNWRVSHpJZGhTRmc?oc=5",
+    "published": "2026-12-09T08:00:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "뉴스웨이",
     "categories": [
       "로봇 산업"
     ],
@@ -3894,6 +5334,19 @@
     ]
   },
   {
+    "title": "\"中 공습에 안보 뚫려\" 현대차 보스턴다이내믹스, 美 의회서 '국가 로봇 전략' 강력 촉구 - 더구루",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4ySmdfUVhzTktzMDhmQ1pHa0R4Tjk3NWdNMmZXV1IxWHowZmVad3RRX2hXODlLRmRJeGNGajMxeDFOYlNHLU9Mci1sSjJtSEZkQjRMM0FTUWE3dWxSYm9EQ0JESQ?oc=5",
+    "published": "2026-12-08T23:50:19+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "더구루",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "AI 로봇"
+    ]
+  },
+  {
     "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽 - Daum",
     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE82UV9TNzEtZnd0QTJVS1V0cHc3RmVmeGFCZDlHdHhnRExtTnp2Z1ZIYV81SmNRbkk4ZkxHRDNJQ2lMTkVvbkE?oc=5",
     "published": "2026-12-08T23:49:11+00:00",
@@ -4930,6 +6383,19 @@
       "효돌",
       "돌봄로봇",
       "소셜로봇"
+    ]
+  },
+  {
+    "title": "돌봄 로봇 선도기관이 현장서 찾은 ‘답’ - 이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMVNrdzZjWHBoQkdLZ3JYanN1ZkJqUXNmRkdFN0dXM2hTWFM3bDlBRlZDUFhLV2l3Q0UwdGJwVkpWY2g1bTdVQV94MVo2YXBNcXdvVDUweTNyUQ?oc=5",
+    "published": "2026-12-08T02:10:00+00:00",
+    "first_seen": "2026-12-14T23:43:04.514493+00:00",
+    "source": "이투데이",
+    "categories": [
+      "로봇 산업"
+    ],
+    "keywords": [
+      "돌봄로봇"
     ]
   },
   {
